@@ -2,6 +2,7 @@ torch>=2.2,<3.0
 transformers<4.50
 scikit-learn
 spacy
+click
 pandas
 numpy<2
 pytest
